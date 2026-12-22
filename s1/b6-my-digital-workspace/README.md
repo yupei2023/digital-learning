@@ -6,4 +6,4 @@ Base Camp 80 min / 3 pts: four-corner workspace record, six-line B1–B6 invento
 
 All downstream essentials remain at Base Camp. A screen tour moves to the optional Ridge. New recovery practice is restricted to disposable files. No installs, purchases, new dates or new accounts required. Browser badges are checklist completion, never grades. Scoring prerequisites match B5: Base >=2 before Ridge; Ridge >=1 before Summit.
 
-The guided rehearsal is optional reference, not an extra required task. Existing lesson clips, source handout and quiz are retained. Mentor review: score evidence, not tool brand or self-rated confidence; privacy slips prompt correction without deduction. Research implementation event: B6 tier redesign on release date, following B5’s 2026-11-13 change.
+The guided rehearsal is optional reference, not an extra required task. Existing lesson clips, source handout and quiz are retained. Mentor review: score evidence, not tool brand or self-rated confidence; privacy slips prompt correction without deduction.
