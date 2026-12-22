@@ -1,3 +1,18 @@
+# B1 tiered redesign · 2026-12-22
+
+Current page source: `tools/build-b1-b4-tiered.py` with content in `tools/tiered/b1.py` and `tools/tiered/patches_b.py`. It builds the quest map, three tier pages, rubric and signposts for the old addresses, and updates navigation and wording in the kept lessons. Edit the source, then run it again; do not hand-edit the built pages.
+
+Week 2 · points 3 / +1.5 / +0.5 (Base Camp / Ridge / Summit).
+- **Base Camp:** W2 first formal email: the attached screenshot (1.5) and the well-formed email (1.5). The learning self-check, with results emailed to oneself, is required and never scored.
+- **Ridge (optional):** one request for help: one image, three sentences, To/Cc with a reason.
+- **Summit (optional):** ten-second reader test, one improvement.
+
+Each Base Camp half: nothing missing = 1.5, one evidence group missing = 1, two or more = 0.5. Ridge counts from 2 Base Camp points; Summit from 1 Ridge point. Work done under the earlier task is never redone and no score already given goes down.
+
+Everything below describes the earlier single-task version and is kept as history.
+
+---
+
 # B1 邮件、截图与附件 Email, Screenshots & Attachments
 
 第一学期 W2 · 5 分 · 🚫 **独立**（本单元全程不使用 AI；任务是一面镜子——评投入与格式规范，不评对错与文笔）· ≤ 120 分钟（r5 起：微课 32 · 跟做 27 · 任务 41 · 日志 20 = 120；年计划 §3b 原写"微课 25 · 跟做 25 + 任务 50 · 日志 20"，见「与年计划不符之处」）

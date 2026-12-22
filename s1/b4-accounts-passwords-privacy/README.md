@@ -1,3 +1,18 @@
+# B4 tiered redesign · 2026-12-22
+
+Current page source: `tools/build-b1-b4-tiered.py` with content in `tools/tiered/b4.py` and `tools/tiered/patches_b.py`. It builds the quest map, three tier pages, rubric and signposts for the old addresses, and updates navigation and wording in the kept lessons. Edit the source, then run it again; do not hand-edit the built pages.
+
+Week 5 · points 3 / +1.5 / +0.5 (Base Camp / Ridge / Summit).
+- **Base Camp:** security upgrade record (1.5); self-diagnosis and naming rule (1.5). Order is fixed: learn, rehearse, repair recovery, then change passwords.
+- **Ridge (optional):** three reminders for the family.
+- **Summit (optional):** sign in a day later, improve one part of the rescue plan.
+
+Each Base Camp half: nothing missing = 1.5, one evidence group missing = 1, two or more = 0.5. Ridge counts from 2 Base Camp points; Summit from 1 Ridge point. Work done under the earlier task is never redone and no score already given goes down.
+
+Everything below describes the earlier single-task version and is kept as history.
+
+---
+
 # B4 账号、密码与隐私 Accounts, Passwords & Privacy
 
 第一学期 W5 · 5 分 · 🚫 **独立**（本单元不使用生成式 AI；密码与验证码不进任何输入框——聊天、翻译、AI 一律不进）· ≤ 120 分钟（年计划 v2.1 §3b 数字基本功行：微课 25 · 跟做 25 + 任务 50 · 日志 20）

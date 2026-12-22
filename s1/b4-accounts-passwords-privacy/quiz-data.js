@@ -13,8 +13,8 @@ window.DL_QUIZ=[
   ],
   "a": 2,
   "why": [
-   "猜密码的是程序不是人：它一秒试上亿次，还背熟了 a→@、o→0 这类花招和你的生日。真正的墙是长度——每长一位，工作量翻几十倍。四个词的长串好记又难破；短密码再花哨也几分钟出局。（当然，微课 1 的这个示例已经印在公开网页上，不能真用。）",
-   "A program does the guessing, not a person: hundreds of millions of tries a second, with a→@ and o→0 memorised along with your birthday. The real wall is length — each added character multiplies the work dozens of times. Four words strung long are memorable and unbreakable; a short fancy password falls in minutes. (And micro-lesson 1's printed example can never be used for real.)"
+   "猜密码的是程序不是人：它试得飞快，还背熟了 a→@、o→0 这类花招和你的生日。最难翻的墙是长度，前提是别人猜不到你用的词。四个互不相干的词连成长串，好记又难猜；短密码再花哨也几分钟出局。（当然，微课 1 的这个示例已经印在公开网页上，不能真用。）",
+   "A program does the guessing, not a person: trying at great speed, with a→@ and o→0 memorised along with your birthday. The hardest wall is length, as long as nobody could guess your words. Four unrelated words strung together are memorable and hard to guess; a short fancy password falls in minutes. (And micro-lesson 1's printed example can never be used for real.)"
   ]
  },
  {

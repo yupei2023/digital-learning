@@ -1,3 +1,18 @@
+# B3 tiered redesign · 2026-12-22
+
+Current page source: `tools/build-b1-b4-tiered.py` with content in `tools/tiered/b3.py` and `tools/tiered/patches_b.py`. It builds the quest map, three tier pages, rubric and signposts for the old addresses, and updates navigation and wording in the kept lessons. Edit the source, then run it again; do not hand-edit the built pages.
+
+Week 4 · points 3 / +1.5 / +0.5 (Base Camp / Ridge / Summit).
+- **Base Camp:** reading report: screenshot, two slips, one decision (1.5); back-translation check of one sentence (1.5).
+- **Ridge (optional):** compare a second tool, look up one word, say when to use which.
+- **Summit (optional):** predict where a long sentence fails, split it, compare.
+
+Each Base Camp half: nothing missing = 1.5, one evidence group missing = 1, two or more = 0.5. Ridge counts from 2 Base Camp points; Summit from 1 Ridge point. Work done under the earlier task is never redone and no score already given goes down.
+
+Everything below describes the earlier single-task version and is kept as history.
+
+---
+
 # B3 翻译与阅读工具 Translation & Reading Tools
 
 第一学期 W4 · 5 分 · 🚫 **独立**（本单元不使用生成式 AI；**翻译工具不视为生成式 AI**——教纲《AI 使用规范》原文，页面多处明示；任务评投入与核对的诚实，不评英语水平）· ≤ 120 分钟（年计划 v2.1 §3b 数字基本功行：微课 25 · 跟做 25 + 任务 50 · 日志 20）

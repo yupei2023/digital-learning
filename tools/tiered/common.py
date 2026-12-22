@@ -1,5 +1,5 @@
-"""Shared builder for the tiered Semester 1 modules M1-M5 (style of B5/B6).
-Content lives in m1.py ... m5.py; run tools/build-m1-m5-tiered.py."""
+"""Shared builder for the tiered Semester 1 modules B1-B4 and M1-M5 (style of B5/B6).
+Content lives in b1.py ... b4.py and m1.py ... m5.py; run tools/build-b1-b4-tiered.py or tools/build-m1-m5-tiered.py."""
 from pathlib import Path
 import json,re
 ROOT=Path(__file__).resolve().parents[2]
@@ -74,7 +74,7 @@ class Module:
         return h(2,'三关怎么玩','How the tiers work')+p(
          f'起点营地全部达标得 {b} 分，是 {T} 分里的及格线；山脊、登顶选做。起点营地分两部分，各 {m.levels[0]} 分，分开评。导师按量规评分：起点营地至少 {m.gate_base} 分才计山脊，山脊至少 {m.gate_ridge} 分才计登顶。公开学习者用同一张量规自评。',
          f'A full Base Camp earns {b} of {T} points, the pass mark; Ridge and Summit are optional. Base Camp has two parts, {m.levels[0]} points each, scored separately. Mentors score with the rubric: Base Camp must earn at least {m.gate_base} before Ridge counts, and Ridge at least {m.gate_ridge} before Summit counts. Open learners self-score with the same rubric.')+p(
-         f'时间预算：起点营地 {mb} + 山脊 {mr} + 登顶 {ms} = {mb+mr+ms} 分钟'+('，分在两周里；三关全做，每周也不超过 120 分钟。' if two else '。')+'自测、选看视频和拓展不计入。',
+         f'时间预算：起点营地 {mb} + 山脊 {mr} + 登顶 {ms} = {mb+mr+ms} 分钟'+('，分在两周里；三关全做，每周也不超过 120 分钟。' if two else '。')+('选做小测验、选看视频和拓展另计。' if m.code[0]=='B' else '自测、选看视频和拓展不计入。'),
          f'Time budget: Base Camp {mb} + Ridge {mr} + Summit {ms} = {mb+mr+ms} minutes'+(', spread over two weeks; even with all three tiers, no week exceeds 120 minutes.' if two else '.')+' The quiz, optional clips and extensions are extra.')+p(
          '徽章来自本浏览器的勾选，表示已准备好接受评分；它不是成绩，也不会跨设备同步。山路只比喻先后顺序：真的登山不登顶算没走完，这里停在营地就是完整的及格；勾选也不等于学会了。',
          'Badges come from ticks saved in this browser and mean “ready for review”; they are not grades and do not sync across devices. The mountain only stands for the order of tasks: a climber who stops at camp has not finished, but stopping at Base Camp here is a complete pass. A tick is not proof of learning either.')
@@ -92,7 +92,7 @@ class Module:
             elif i: cards+=p('先完成前一关的清单；随时可预览。本地勾选不决定分数。','Finish the earlier checklist first; preview anytime. Local ticks do not decide your score.','q-lock')
             cards+=f'<a class="q-btn" href="{PAGE[t]}">'+bi('打开步骤 →','Open the steps →')+'</a></div></section>'
         cards+='</div>'
-        body=hero+'<div class="meta"><span class="tag">'+bi(f'{fmt(m.total)} 分',f'{fmt(m.total)} pts')+'</span><span class="tag">'+bi('每周 ≤ 120 分钟','≤ 120 min a week')+'</span><span class="tag">'+bi(*m.ai)+'</span></div>'+X['intro']+status+h(2,'从起点营地开始','Start at Base Camp')+cards+X.get('plan','')+m.rules()+h(2,'学完你能做到','What you will be able to do')+ul(X['goals'],'ol')+'<div class="card note" id="ai">'+h(2,'AI 使用与隐私','AI use and privacy')+m.aicard+m.privacy+'</div>'+X.get('figure','')+X.get('videos','')+links(('rubric.html','评分量规','Scoring rubric'),('reading.html','读本','Reader'),('quiz.html','选做自测','Optional self-quiz'),('want-more.html','选做拓展','Optional extensions'),*X.get('links',[]))+links(*m.nextlinks)
+        body=hero+'<div class="meta"><span class="tag">'+bi(f'{fmt(m.total)} 分',f'{fmt(m.total)} pts')+'</span><span class="tag">'+bi('每周 ≤ 120 分钟','≤ 120 min a week')+'</span><span class="tag">'+bi(*m.ai)+'</span></div>'+X['intro']+status+h(2,'从起点营地开始','Start at Base Camp')+cards+X.get('plan','')+m.rules()+h(2,'学完你能做到','What you will be able to do')+ul(X['goals'],'ol')+'<div class="card note" id="ai">'+h(2,'AI 使用与隐私','AI use and privacy')+m.aicard+m.privacy+'</div>'+X.get('figure','')+X.get('videos','')+links(('rubric.html','评分量规','Scoring rubric'),*([('reading.html','读本','Reader')] if (m.dir/'reading.html').exists() else []),('quiz.html','选做自测','Optional self-quiz'),('want-more.html','选做拓展','Optional extensions'),*X.get('links',[]))+links(*m.nextlinks)
         m.write('index.html','任务地图','Quest map',body,'quest-map')
     def base_page(m):
         body=m.tierhead('base')+'<div class="card">'+m.index['base_note']+'</div>'; n=1
@@ -124,18 +124,18 @@ class Module:
         rows=[]
         for i,x in enumerate(m.parts,1):
             rows.append((f'row{i}',f'起点营地 · {x["short"][0]} · {L[0]} 分',f'Base Camp · {x["short"][1]} · {L[0]} pts',
-              (f'{L[0]} · 作品打得开，下面这一部分的证据组一组不缺。',f'{L[0]} · The work opens and no evidence group listed for this part is missing.'),
+              (f'{L[0]} · {x.get("opens",("作品打得开","The work opens"))[0]}，下面这一部分的证据组一组不缺。',f'{L[0]} · {x.get("opens",("作品打得开","The work opens"))[1]} and no evidence group listed for this part is missing.'),
               (f'{L[1]} · 恰好缺一组。',f'{L[1]} · Exactly one group missing.'),
-              (f'{L[2]} · 缺两组或更多，但有可读（可听）的原创内容。0 · 没有可看到的原创证据。',f'{L[2]} · Two or more groups missing, but some original work can be read or heard. 0 · No original evidence can be seen.')))
+              (f'{L[2]} · 缺两组或更多，但有可读{"" if m.code[0]=="B" else "（可听）"}的原创内容。0 · 没有可看到的原创证据。',f'{L[2]} · Two or more groups missing, but some original work can be read{"" if m.code[0]=="B" else " or heard"}. 0 · No original evidence can be seen.')))
         for t,i in (('ridge',1),('summit',2)):
             r=getattr(m,t)['rubric']; v=fmt(m.pts[i])
             rows.append((f'row{i+2}',f'{NAME[t][0]} · +{v} 分',f'{NAME[t][1]} · +{v} pt'+('' if v=='1' else 's'),(f'{v} · '+r[0][0],f'{v} · '+r[0][1]),
               ((f'{m.gate_ridge} · '+r[1][0],f'{m.gate_ridge} · '+r[1][1]) if t=='ridge' else ('不设部分分。','No partial credit.')),('0 · '+r[2][0],'0 · '+r[2][1])))
         for id,zh,en,*cells in rows:
             body+=f'<tr id="{id}">'+''.join(f'<td data-zh="{x[0]}" data-en="{x[1]}">'+c+'</td>' for x,c in zip(th,['<b>'+bi(zh,en)+'</b>']+[bi(*t) for t in cells]))+'</tr>'
-        body+='</table></div>'+h(2,'起点营地：缺项怎么数','Base Camp: counting what is missing')+p('两部分分开数。每组最多算缺一次，同一个问题不重复扣。登记、日志、微课和练习不计分；作品看得到就先评，再提醒补登记。','Count the two parts separately. A group counts as missing at most once, and the same problem is never counted twice. Registration, logs, lessons and practice carry no points; if the work can be seen, score it first and then ask for the registration.')
+        body+='</table></div>'+h(2,'起点营地：缺项怎么数','Base Camp: counting what is missing')+p(*m.index.get('count_note',('两部分分开数。每组最多算缺一次，同一个问题不重复扣。登记、日志、微课和练习不计分；作品看得到就先评，再提醒补登记。','Count the two parts separately. A group counts as missing at most once, and the same problem is never counted twice. Registration, logs, lessons and practice carry no points; if the work can be seen, score it first and then ask for the registration.')))
         for x in m.parts: body+=h(3,*x['short'])+ul(x['groups'],'ol')
-        body+=m.rubric_notes+h(2,'共同要求（不计分）','Shared requirements (not scored)')+m.aicard+m.privacy+p('链接打不开先当技术问题处理：导师请你检查有没有点“发布”，修好再评，不扣分。怀疑代写时按课程学术诚信程序核实，不凭文风猜。两位导师先用同一份样例对齐尺度。','A link that will not open is treated as a technical fault first: the mentor asks whether you pressed “publish” and scores it once fixed, with no deduction. Suspected ghost-writing goes through the course integrity process, never guesses from style. The two mentors calibrate on one shared sample first.')+links(('index.html','← 任务地图','← Quest map'),('base-camp.html','起点营地 →','Base Camp →'))
+        body+=m.rubric_notes+h(2,'共同要求（不计分）','Shared requirements (not scored)')+m.aicard+m.privacy+p(*m.index.get('link_note',tuple(t.replace('process, never guesses from style','process; mentors never guess from style') if m.code[0]=='B' else t for t in ('链接打不开先当技术问题处理：导师请你检查有没有点“发布”，修好再评，不扣分。怀疑代写时按课程学术诚信程序核实，不凭文风猜。两位导师先用同一份样例对齐尺度。','A link that will not open is treated as a technical fault first: the mentor asks whether you pressed “publish” and scores it once fixed, with no deduction. Suspected ghost-writing goes through the course integrity process, never guesses from style. The two mentors calibrate on one shared sample first.'))))+links(('index.html','← 任务地图','← Quest map'),('base-camp.html','起点营地 →','Base Camp →'))
         m.write('rubric.html','量规','Rubric',body)
     def signpost_pages(m):
         for name,(zh,en,target,anchors) in m.signposts.items():
@@ -171,6 +171,7 @@ class Module:
     def build(m):
         m.index_page();m.base_page();m.challenge('ridge');m.challenge('summit');m.rubric_page();m.signpost_pages()
 
+INDEP=p('本周标注 🚫 独立：全程不用生成式 AI，包括润色。评的是你做了没有、写得具体不具体，不评文采。朴素、清楚就可以拿满分。','This week is 🚫 Independent: no generative AI at any point, polishing included. What counts is that you did it and wrote it specifically, never fine prose. Plain and clear can earn full marks.')
 ASSISTED=p('本单元标注 ✅ 辅助：可以用课程认可清单里的 AI 工具帮忙改通顺文字，在文末附两三句“AI 使用说明”；没用就写“本文未使用 AI”。不用 AI 同样可以拿满分。经历、观点和记录必须是你自己的，不能让 AI 代写。','This module is ✅ Assisted: tools on the course’s approved list may help smooth your wording, with a two- or three-sentence AI use note at the end; otherwise write “No AI was used”. Full marks are equally reachable without AI. The experiences, views and records must be your own; AI may not write them for you.')
 PRIVACY=p('发布前检查：没有真名、正脸照片、学校全名，也没有别人的姓名和信息。不小心放了，先撤下或遮住再发布，不扣分。','Before publishing, check: no real names, face photos or full school name, and nobody else’s name or details. If something slips through, remove or mask it and republish; it costs no points.')
 def submit(code,title,email=False):
