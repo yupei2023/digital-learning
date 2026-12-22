@@ -9,7 +9,7 @@ Week 3 · points 3 / +1.5 / +0.5 (Base Camp / Ridge / Summit).
 
 Each Base Camp half: nothing missing = 1.5, one evidence group missing = 1, two or more = 0.5. Ridge counts from 2 Base Camp points; Summit from 1 Ridge point. Work done under the earlier task is never redone and no score already given goes down.
 
-Open choice for the instructor: micro-lesson 2 has no clip. The one usable candidate is the Wix clip already embedded in `wix-guide.html` (BV1KsUsYCER6); the student page shows a short placeholder.
+Micro-lesson 2 and `wix-guide.html` share one course-made clip, `media/five-moves-clip.mp4` (1:24, silent, bilingual captions). Source and renderer: `tools/clips/`. The earlier Wix clip (BV1KsUsYCER6) was removed on 2026-12-22 because it shows a full name and a face photo, starts from Google and never sets no-index; see `media/scripts.md`.
 
 Everything below describes the earlier single-task version and is kept as history.
 

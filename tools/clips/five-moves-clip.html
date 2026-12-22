@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>B2 · five moves clip (source)</title><meta name="description" content="Source of the course-made clip in B2 micro-lesson 2; add ?play to the address to watch it in a browser."><style>
+*{box-sizing:border-box;margin:0}body{background:#000;overflow:hidden}
+#stage{position:relative;width:1280px;height:720px;overflow:hidden;background:#fbfaf7;color:#142338;font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif}
+#stage>*{position:absolute}
+.lab{font-size:32px;font-weight:700;color:#183b5d;top:222px;height:44px;line-height:44px;white-space:nowrap}
+.win{top:272px;width:584px;height:408px;border:4px solid #183b5d;border-radius:18px;background:#fff;overflow:hidden}
+.win>*{position:absolute}
+#E,#V{left:0;top:0;width:100%;height:100%}.bar,.btn{z-index:2}.bar{left:0;top:0;width:100%;height:58px;background:#e8eef4;border-bottom:3px solid #c2d5e7;font-size:28px;line-height:55px;padding-left:18px;white-space:nowrap}
+.btn{height:46px;line-height:46px;border-radius:10px;font-size:26px;font-weight:700;text-align:center;top:5px}
+.pub{right:8px;width:178px;background:#426b92;color:#fff}.save{right:196px;width:142px;background:#fff;border:3px solid #426b92;color:#426b92;line-height:40px}
+.tabs{left:0;top:58px;width:100%;height:54px;display:flex;border-bottom:2px solid #e4e1da}
+.tabs span{flex:1;text-align:center;font-size:27px;line-height:52px;color:#58687a}.tabs .on{color:#183b5d;font-weight:700;box-shadow:inset 0 -6px #b45309}
+.pg,.none{position:absolute}.pg{left:0;top:112px;width:100%;height:290px}.pg>*{position:absolute}
+.big{font-size:42px;font-weight:700;white-space:nowrap}.mid{font-size:32px;color:#1f2937;white-space:nowrap}
+.none{left:0;width:100%;text-align:center;top:165px;font-size:36px;color:#58687a;line-height:52px}
+.card{top:120px;width:166px;height:220px;border:4px solid #c2d5e7;border-radius:14px;background:#fff;padding:14px}
+.card i{display:block;border-radius:6px;background:#c2d5e7;margin-bottom:12px}
+.row{left:24px;width:528px;border-radius:12px;padding:8px 18px;font-size:32px;line-height:44px;white-space:nowrap}
+#band{left:0;top:0;width:1280px;height:212px;background:#183b5d;color:#fff}
+#band>*{position:absolute}#num{left:40px;top:38px;width:104px;height:104px;border-radius:50%;background:#f2b45c;color:#142338;font-size:66px;font-weight:700;line-height:102px;text-align:center}
+#zh{left:176px;top:14px;font-size:62px;font-weight:700;line-height:84px;white-space:nowrap}#en{left:178px;top:100px;font-size:40px;line-height:56px;white-space:nowrap;color:#e8eef4;font-family:"Segoe UI","Microsoft YaHei",sans-serif}
+#dots{left:178px;top:174px;display:flex;gap:12px}#dots i{width:74px;height:10px;border-radius:5px;background:#426b92}#dots i.on{background:#f2b45c}
+#cur{width:46px;height:58px;z-index:9}
+#ring{border:7px solid #b45309;border-radius:16px;z-index:8}
+</style></head><body><div id="stage">
+<div class="lab" style="left:44px">编辑器 Editor · <span id="only">只有你看得见</span></div><div class="lab" style="left:656px">访客看到的 What visitors see</div>
+<div class="win" style="left:40px"><div class="bar" id="ebar"></div><div class="btn save" id="save">保存 Save</div><div class="btn pub" id="pub">发布 Publish</div><div id="E"></div></div>
+<div class="win" style="left:656px"><div class="bar" id="vbar"></div><div id="V"></div></div>
+<div id="band"><div id="num"></div><div id="zh"></div><div id="en"></div><div id="dots"><i></i><i></i><i></i><i></i><i></i></div></div>
+<div id="ring"></div>
+<svg id="cur" viewBox="0 0 46 58"><path d="M4 3 L4 46 L15 36 L23 54 L32 50 L24 33 L39 32 Z" fill="#142338" stroke="#fff" stroke-width="4" stroke-linejoin="round"/></svg>
+</div><script>
+const $=i=>document.getElementById(i),DUR=84;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),ease=x=>{x=cl(x);return x*x*(3-2*x)};
+const AV='<svg style="left:28px;top:26px;width:132px;height:132px" viewBox="0 0 10 10"><rect width="10" height="10" rx="2" fill="#e8eef4"/><path d="M5 1.4 6 4 8.6 5 6 6 5 8.6 4 6 1.4 5 4 4Z" fill="#b45309"/><circle cx="2.2" cy="2.2" r=".7" fill="#426b92"/><circle cx="7.8" cy="7.8" r=".7" fill="#426b92"/></svg>';
+const GREY='<div style="left:28px;top:26px;width:132px;height:132px;border-radius:20px;background:#c2d5e7"></div>';
+const tabs=n=>'<div class="tabs" style="position:absolute">'+['关于我','学习日志','作品集'].map((t,i)=>`<span class="${i==n?'on':''}">${t}</span>`).join('')+'</div>';
+const about=(av,l1,l2)=>tabs(0)+'<div class="pg">'+(av?AV:GREY)+`<div class="big" style="left:190px;top:30px">${l1}</div><div class="mid" style="left:190px;top:96px">${l2}</div></div>`;
+const LN=['学会了：','卡在：','下周想：'],W3=['建网站','忘了再发布','读懂英文'],W2=['发附件','找不到文件','建网站'];
+const blk=(top,bg,wk,L)=>`<div class="row" style="position:absolute;top:${top}px;height:122px;background:${bg}"><b style="position:absolute;top:38px">${wk}</b><div style="position:absolute;left:150px;top:7px;font-size:27px;line-height:36px">${L.map((x,i)=>x===null?'':LN[i]+x).join('<br>')}</div></div>`;
+const log=(n,draft)=>tabs(1)+'<div class="pg">'+(n?blk(12,draft?'#fff4e0':'#e6f4ec','第 3 周',n):'')+blk(n?146:12,'#f3f1ec','第 2 周',W2)+'</div>';
+const type=(s,p)=>s.slice(0,Math.round(s.length*cl(p)));
+// captions: from, step (0=none), zh, en
+const C=[[0,0,'建一个网站，五个动作','Build a website in five moves'],[4.5,1,'选一个简洁的模板','Pick a clean template'],[14,2,'换成自己的话和图案','Use your own words and pattern'],[26,3,'查好隐私，再点发布','Check privacy, then press Publish'],[36,4,'复制访客这边的网址','Copy the address on the visitor side'],[45,5,'关掉“允许搜索引擎收录”','Turn off “allow search engines”'],[51,5,'有链接的人，仍然能打开','People with the link can still open it'],[56,0,'改好了，网址上还是旧的？','Edited, but the site looks old?'],[62.5,0,'“保存”只存草稿','“Save” only keeps a draft'],[67,3,'再点一次发布','Press Publish again'],[74,0,'检查后登记；公开学习者发给自己','Check, then register. Open learners: email yourself.'],[79,0,'改一改，再发布：每周都这样','Edit, then publish: every week']];
+// cursor path: time, x, y
+const P=[[0,560,640],[5,560,440],[8,322,330],[14,322,330],[16,330,350],[25,330,350],[29,540,112],[35,540,112],[38,1130,108],[44,1130,108],[46.5,525,212],[50,525,212],[52,525,330],[55,525,330],[57,545,440],[60,545,440],[61,360,112],[66,360,112],[69,540,112],[74,540,112],[76,900,330],[84,900,330]];
+const K=[9.5,31,40,48.5,61.5,70]; // clicks
+window.setT=t=>{
+ let c=C[0];for(const q of C)if(t>=q[0])c=q;const a=ease((t-c[0])/.35);
+ $('num').textContent=c[1]?'①②③④⑤'[c[1]-1]&&c[1]:(t>=56&&t<67?'?':'★');$('zh').textContent=c[2];$('en').textContent=c[3];for(const e of ['zh','en','num'])$(e).style.opacity=c[0]?a:1;
+ $('zh').style.fontSize=c[2].length>13?'56px':'62px';
+ [...$('dots').children].forEach((d,i)=>d.className=(t>=[4.5,14,26,36,45][i])?'on':'');
+ let e='',eb='我的网站',v='<div class="none">还没有网站<br>No site yet</div>',vb='　';const live='chenxing.example';
+ $('save').style.opacity=$('pub').style.opacity=t<14?.25:1;
+ if(t<11.5){const s=t>9.5;eb='模板 Templates';e=[0,1,2].map(i=>`<div class="card" style="position:absolute;left:${22+i*184}px;${i==1&&t>8?'border-color:#b45309;':''}opacity:${s&&i!=1?1-ease((t-9.5)/.8):1}">${[['60px','90%','70%'],['96px','70%','90%'],['30px','90%','90%']][i].map((w,k)=>k?`<i style="height:14px;width:${w}"></i>`:`<i style="height:${w};background:${['#c2d5e7','#426b92','#e4e1da'][i]}"></i>`).join('')}<i style="height:14px;width:50%"></i></div>`).join('')}
+ else if(t<14)e=about(0,'<span style="color:#8a93a0">示例文字</span>','<span style="color:#8a93a0">Lorem ipsum</span>');
+ else if(t<45)e=about(t>22,t<16.5?'<span style="background:#fff4e0;color:#8a93a0">示例文字</span>':type('我是晨星',(t-16.5)/2)+(t<18.6?'|':''),t<19?'<span style="color:#8a93a0">Lorem ipsum</span>':type("I'm Chenxing",(t-19)/2.2));
+ if(t>=26&&t<31.3)e+=`<div style="position:absolute;left:28px;top:318px;font-size:31px;font-weight:700;color:#2a794b;white-space:nowrap">${['✓ 化名','✓ 图案头像','✓ 没写学校'].map((x,i)=>`<span style="opacity:${ease((t-26.4-i*.8)/.4)};margin-right:26px">${x}</span>`).join('')}</div>`;
+ if(t<45);else if(t<56){const off=t>48.5,k=ease((t-48.5)/.5);eb='设置 Settings';e=`<div style="position:absolute;left:28px;top:98px;font-size:34px;font-weight:700;line-height:50px">允许搜索引擎收录<br><span style="font-size:28px;font-weight:400">Allow search engines</span></div><div style="position:absolute;left:426px;top:112px;width:124px;height:66px;border-radius:33px;background:${off?'#8a93a0':'#2a794b'}"><div style="position:absolute;top:6px;left:${64-58*k}px;width:54px;height:54px;border-radius:50%;background:#fff"></div></div><div style="position:absolute;left:28px;top:236px;font-size:40px;font-weight:700;color:${off?'#b45309':'#2a794b'}">${off?'已关闭 Off':'开着 On'}</div>`}
+ else e=log(t<57?0:W3.map((x,i)=>t<57+i?null:type(x,(t-57-i)/.8)),t<70.5);
+ if(t>=31.6){vb=live;v=t<56?about(1,'我是晨星',"I'm Chenxing"):t<70.8?log(0,0):log(W3,0)}
+ $('ebar').textContent=eb;$('vbar').textContent=vb;$('E').innerHTML=e;$('V').innerHTML=v;
+ $('V').style.opacity=t>31.6&&t<32.6?ease(t-31.6):t>70.8&&t<71.8?ease(t-70.8):1;
+ $('only').textContent='只有你看得见';
+ let i=0;while(i<P.length-2&&t>=P[i+1][0])i++;const q=P[i],r=P[i+1],m=ease((t-q[0])/(r[0]-q[0]));let x=q[1]+(r[1]-q[1])*m,y=q[2]+(r[2]-q[2])*m;
+ const ck=K.find(k=>Math.abs(t-k)<.28);$('cur').style.cssText=`left:${x}px;top:${y+206}px;transform:scale(${ck?.8:1});opacity:${t<4.5||t>=76?0:1}`;
+ let R=null;if(t>=38&&t<44.5)R=[660,68,576,60];if(t>=52&&t<56)R=[652,62,592,416];if(t>=62.5&&t<67)R=[652,62,592,416];if(t>=71.8&&t<79)R=[652,62,592,416];
+ $('ring').style.cssText=R?`display:block;left:${R[0]}px;top:${R[1]+206}px;width:${R[2]}px;height:${R[3]}px;opacity:${.65+.35*Math.cos(t*4)}`:'display:none';
+ $('pub').style.transform=(ck==31||ck==70)?'scale(.93)':'';$('save').style.transform=ck==61.5?'scale(.93)':'';
+ if(t>61.6&&t<66.9)$('save').textContent='已保存 ✓';else $('save').textContent='保存 Save';
+ if((t>31.5&&t<36)||t>70.5)$('pub').textContent='已发布 ✓';else $('pub').textContent='发布 Publish';
+};setT(0);
+if(location.search.includes('play')){const s=performance.now();(function f(){setT(((performance.now()-s)/1000)%DUR);requestAnimationFrame(f)})()}
+</script></body></html>

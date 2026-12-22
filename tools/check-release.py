@@ -15,7 +15,8 @@ Gates
      which is what progress.js reports back to the learner).
   3  every page has a <meta name="description">.
   4  every teaching page (not rubric / quiz / want-more / self-check / statement)
-     carries a Bilibili embed or a marked ［placeholder］.
+     carries a Bilibili embed, a course-made clip stored in the module's own media
+     folder (the file must exist), or a marked ［placeholder］.
   5  every Bilibili embed has danmaku=0 and autoplay=0; no YouTube, no Google-hosted asset.
   6  every non-Bilibili external link is marked 待实测 inside its own list item or paragraph.
   7  no duplicate id anywhere in one page.
@@ -103,7 +104,11 @@ for f in pages:
     if role and role.group(1) not in ROLES:
         bad(4, '%s: unknown dl-page-role "%s"' % (f, role.group(1)))
     if f.startswith('s1/') and os.path.basename(f) not in EXEMPT and '/media/handouts/' not in f and not role:
-        if 'player.bilibili.com' not in s and '\uff3bplaceholder\uff3d' not in s:
+        own = re.findall(r'<video[^>]* src="(media/[^"]+)"', s)
+        for v in own:
+            if not os.path.isfile(os.path.join(os.path.dirname(f), v)):
+                bad(4, '%s: missing clip %s' % (f, v))
+        if not own and 'player.bilibili.com' not in s and '\uff3bplaceholder\uff3d' not in s:
             bad(4, '%s: a teaching page with neither a video nor a marked placeholder' % f)
 
     for m in re.finditer(r'player\.bilibili\.com/player\.html\?([^"\']+)', s):

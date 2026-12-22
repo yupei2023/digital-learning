@@ -96,3 +96,9 @@ Embeds use Bilibili's official external player with danmaku off and no autoplay,
 
 **`lesson-2-five-moves-and-seven-pits.html` 仍留 `［placeholder］`，是一次有理由的取舍 A deliberate gap**
 这一课刻意讲的是**与平台无关**的五个动作。2026-08-31 按「所见即所得 建站」「网站 发布 上线」检索，中文片源要么绑定某一家平台，要么是 AI 生成建站（第一学期不用）。唯一可用的候选，是本单元《从零建站的分步手册》已经嵌着的那一段（BV1KsUsYCER6，14:08，UP 主 HOW向阳学习，讲 Wix，2024-11-18，已核实）——把它搬进微课，就等于在教学里认定了平台，与本文件开头「平台定下来之前不嵌任何平台专属教程」的既定做法直接冲突。所以本轮**没有**嵌入它，改为在页面上写明这一冲突。平台一旦定下来，把 `<p class="ph">` 换成正常的 `.video` 区块即可，候选片源已在此备好。
+
+## 2026-12-22 · 微课 2 与建站手册的视频 The clip for micro-lesson 2 and the build guide
+**现用 In use:** `media/five-moves-clip.mp4`（1:24，1280×720，无声，中英字幕，约 1.3 MB）+ 封面 `five-moves-clip.jpg`。本课程自制动画：示意的编辑器、保留域名 `chenxing.example`、化名“晨星”、图案头像，没有真实平台界面、真人或他人素材。站内直接播放，不依赖 B 站。源文件 `tools/clips/five-moves-clip.html`，用 `tools/clips/render-clip.mjs` 逐帧导出，再用 ffmpeg 合成（20 帧/秒，H.264，crf 22）。
+**撤下 Removed:** 手册原来嵌的 BV1KsUsYCER6。画面里有完整姓名和正脸照片，从 Google 开始，还加了联系表单和社交链接，没有出现“不收录”设置，和本课程的隐私规则相反。
+**看过但不用 Checked and not used**（2026-12-22 在 B 站约 20 次检索；只看画面，没有听音频）：BV1DWeseAEmf（建站公司宣传片，要手机号、买域名）；BV1W3L5zKEXw（Cargo 平台，特效为主）；BV1R6crzFEoY（32 分钟，简介有付费广告）；BV1N78cejEQ8（要租服务器）；BV1KK411r7Aa（企业建站套餐）；BV1JG346uEVs（用生成工具建站）。
+**待实测 To test:** 真实手机、大陆网络下的播放。
