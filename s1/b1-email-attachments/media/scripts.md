@@ -39,7 +39,7 @@ All micro-lesson slots, the follow-along and the task page carry public Bilibili
 Embeds use Bilibili's official external player with danmaku off and no autoplay, plus a direct link and duration. Every BV id was checked against the Bilibili view API on 2026-08-30 (exists, public, single part).
 
 ## 不使用的教师旧材料 Instructor's old materials NOT reused
-- `../教学 Instuction/视频说明-FLA邮箱发邮件.mov`——**前任职学校的邮箱系统演示**（含校名与校内流程），按信息控制规则不复用；操作演示改用公开 B 站教程。
+- `../教学 Instuction/视频说明-FLA邮箱发邮件.mov`——**前任职学校的邮箱系统演示**（含校名与校内流程），为保护隐私不复用；操作演示改用公开 B 站教程。
 - ~~`../校本教材-在线学习/first Email-1.jpeg`——旧扫描配图，出处不明，不复用。~~ **2026-08-31 改判**：经 ShiFu 逐张批准，本图裁去底部烧录说明条后用于 index 情境引入，页面注明出处不详、作历史说明之用（见上表末行）。同时按照片上烧录的时间修订正文史实：邮件为 **1987 年 9 月 20 日 20 时 55 分**成功发出（9 月 14 日的第一次尝试因协议错误失败），原稿写作 9 月 14 日发出，已更正；标语按通行译法作"越过长城，走向世界"。
 - 校本教材中"在线学习礼仪"一节（Zoom/钉钉直播课堂规范）——面向直播课堂，与本课程纯异步形态不符；只取其"尊重与礼貌"的精神，条目未复用。
 

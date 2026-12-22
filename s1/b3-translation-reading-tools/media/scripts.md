@@ -31,7 +31,7 @@ All lesson slots, the follow-along, the task page and the module home carry publ
 Embeds use Bilibili's official external player with danmaku off and no autoplay, plus a direct link and duration. Every BV id was checked against the Bilibili view API (browser UA + Referer) on 2026-08-30: exists, public, single part.
 
 ## 刻意不用的素材 Deliberately NOT used
-- **AI 框架的翻译视频**（"AI 翻译神器""沉浸式翻译 + 大模型"等）——第一学期禁 AI 主题（披露控制），全部未选。
+- **AI 框架的翻译视频**（"AI 翻译神器""沉浸式翻译 + 大模型"等）——第一学期不收 AI 主题资源，全部未选。
 - **腾讯交互翻译演示视频**（BV12v4y1d7q6）——内容合适但 UP 主已注销账号，来源不稳，只在工具表里给官网链接（待实测），不嵌视频。
 - **翻译软件横评类视频**（多以谷歌翻译为主角）——Google 翻译不在课程工具清单（大陆打不开），未选。
 - 校本教材与读本的旧截图配图——旧界面、出处混杂，不复用；本单元的"图"为自绘 SVG。

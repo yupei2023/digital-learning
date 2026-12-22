@@ -19,7 +19,7 @@ Two of the three micro-lesson slots carry established materials; one is text-onl
 嵌入方式：`player.bilibili.com/player.html?bvid=…&p=1&high_quality=1&danmaku=0&autoplay=0`，关闭弹幕、不自动播放，附直达链接。
 
 ## 教师自有素材（可替换）Instructor's own material (for replacement)
-- `教学 Instuction/2 What is online learning/What is online learning? (VoiceThread).docx`——2021 年英文讲稿。火箭与泥路故事已改写为单元首页情境引入（中英）；名词梳理与 1987 年电子邮件已写入微课 1 文字版。讲稿中涉及教师就读院校与前任学校的段落未复用（信息控制与隐私规则）。
+- `教学 Instuction/2 What is online learning/What is online learning? (VoiceThread).docx`——2021 年英文讲稿。火箭与泥路故事已改写为单元首页情境引入（中英）；名词梳理与 1987 年电子邮件已写入微课 1 文字版。讲稿中涉及教师就读院校与前任学校的段落未复用（隐私规则）。
 - `教学 Instuction/段玉佩的一些教学视频/[Chinese]-Introduction-to-Online-Learning.mov`——2021 年自录绪论视频，可剪 ≤ 5 分钟片段上传 B 站替换微课 1 的第三方视频。是否剪用由 ShiFu 决定（README 假定 7）。
 
 ---

@@ -60,7 +60,7 @@ Semester 1, W8–9 · 10 pts · ✅ Assisted · ≤ 120 min/week (watch & read 4
 | # | 文件 File | 材料 Material |
 |---|---|---|
 | 17 | `mentor/scoring-sheet.md` | M1 评分表：两项任务如何合成 10 分；登记表列名；常见证据不足的情形 Scoring sheet |
-| 18 | `mentor/feedback-bank.md` | 反馈句式库（按三条目标 × 四级）+ 信息控制提醒（边界见导师手册·信息控制节）Feedback phrase bank + disclosure reminder (boundaries in the mentor handbook) |
+| 18 | `mentor/feedback-bank.md` | 反馈句式库（按三条目标 × 四级）+ 材料开放进度提醒（见导师页第 8 节“按进度开放的材料”）Feedback phrase bank + reminder about material that opens on a schedule (mentor page, section 8) |
 
 ### 共享组件（仓库级，一次开发，各单元复用）Shared, repo-level（`../../assets/`）
 - `site.css`：双语版式（每段文字都有 zh/en 两份；页眉 English / 中文 按钮切换）、600px 以下量规与时间表改为卡片、可放大、屏幕阅读器友好

@@ -25,9 +25,9 @@ All micro-lesson slots and week/task pages carry public Bilibili clips (e-portfo
 Embeds use Bilibili's official external player with danmaku off and no autoplay, plus a direct link and duration. Every newly used BV id was checked against the Bilibili view API on 2026-08-30 (exists, public, single part).
 
 ## 不使用的教师旧材料 Instructor's old materials NOT reused
-- 2025 秋季班的证书模板（`…/Digital Learning Certificates/[模板] Certificate….docx`）——**含前任职学校名称**，按信息控制规则不复用；本课程的"学习完成声明"为新写的无校名版本，证书签发流程见导师手册。
+- 2025 秋季班的证书模板（`…/Digital Learning Certificates/[模板] Certificate….docx`）——**含前任职学校名称**，为保护隐私不复用；本课程的"学习完成声明"为新写的无校名版本，证书签发流程见导师手册。
 - 2025 秋季班的学习记录单——面向该校班级流程，与本课程"网站 + 登记表"流程不符，不复用。
-- 《路》原文中作者求学、任教相关的校名段落——按 M3 评估与信息控制规则，节选未收入（读本页有编者注）。
+- 《路》原文中作者求学、任教相关的校名段落——按 M3 评估与隐私规则，节选未收入（读本页有编者注）。
 
 ## 未找到 Not found
 - B 站上没有直接面向中学生讲"学习作品集怎么挑选与写说明"的视频；微课 1、2 的讲解靠文字版与活动，或按下方脚本自录。

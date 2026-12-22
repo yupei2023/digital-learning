@@ -70,7 +70,7 @@ English captions: see the text version on w1.html (section 3, "Course intro · t
 
 **待补 To come（2026-08-31 检索后仍空缺）** — 四页留有 `［placeholder］` 视频位：
 - `lesson-1-meet-the-instructor.html`：需教师本人出镜的自我介绍（≤ 5 分钟）。第三方视频替代不了这一页；本文件已记有 2021 年自录绪论视频 `[Chinese]-Introduction-to-Online-Learning.mov` 可剪用，是否剪用由 ShiFu 决定。
-- `lesson-2-about-ai.html`：选片牵涉信息披露规则（第一学期不放 AI 主题拓展材料），交 ShiFu 定夺，本轮不代选。
+- `lesson-2-about-ai.html`：选片要符合课程安排（第一学期不放 AI 主题拓展材料），交 ShiFu 定夺，本轮不代选。
 - `lesson-4-get-set-up.html`：候选片源要么演示本课程不用的平台，要么与 B1、B4 重复；待平台确定后再补。
 - `activity-how-this-course-works.html`：检索结果多为应试与“逆袭”口吻（「卷王」「暴涨」「逆袭」），与本课程“不谈分数、不设迟交处罚”的立场冲突，宁缺。
 
@@ -85,12 +85,12 @@ ShiFu ruled on 2026-08-31 that a **required** clip on using AI safely may sit on
 |---|---|---|---|---|---|
 
 **2026-08-31 · 已撤下 Withdrawn**：`lesson-2-about-ai.html` 上一度出现过一段必做视频（《学生用 AI 搜题写作业，怎样才算用得合理？》，3:18，中国青年报，BV17tcZzVE8L）。撤下的理由有三条，任何一条都足够：
-1. **它是 AI 主题的。** 第一学期的披露控制明确规定不放 AI 主题的拓展材料——片源的权威性不改变这一条。
+1. **它是 AI 主题的。** 按课程安排，第一学期不放 AI 主题的拓展材料——片源的权威性不改变这一条。
 2. **它被标成"必做 3:18"。** 第 1 周的时间表已经精确排满 120 分钟，且未把这 3:18 计入；页面说必做、周页面不计时，两处直接矛盾，学生按哪一处都不对。
 3. **它是坏的。** 嵌入地址写的是 `bvid=%s`，一个没有被替换掉的格式占位符——那个播放器根本加载不出任何东西。
 BV 号本身有效（2026-08-31 核实），此处保留记录，供第二学期第 8 单元（AI 使用那一单元）需要时取用。
 
-**Withdrawn 2026-08-31**: a required 3:18 clip on students using AI for homework (China Youth Daily, BV17tcZzVE8L) briefly appeared on `lesson-2-about-ai.html`. Any one of three reasons is sufficient to remove it: it is AI-themed, which Semester 1 disclosure control forbids regardless of how authoritative the source is; it was marked required while Week 1 already totals exactly 120 minutes and does not count it, so the page and the week page contradict each other; and the embed read `bvid=%s`, an unsubstituted format placeholder that loads nothing. The BV id is valid (verified 2026-08-31) and is kept on record for Semester 2 Module 8, where AI use is the actual subject.
+**Withdrawn 2026-08-31**: a required 3:18 clip on students using AI for homework (China Youth Daily, BV17tcZzVE8L) briefly appeared on `lesson-2-about-ai.html`. Any one of three reasons is sufficient to remove it: it is AI-themed, and Semester 1 has no AI-themed resources, however authoritative the source; it was marked required while Week 1 already totals exactly 120 minutes and does not count it, so the page and the week page contradict each other; and the embed read `bvid=%s`, an unsubstituted format placeholder that loads nothing. The BV id is valid (verified 2026-08-31) and is kept on record for Semester 2 Module 8, where AI use is the actual subject.
 
 ### ⚠️ 待 ShiFu 裁定：第 1 周分钟数超出 120 Open for ShiFu: Week 1 now exceeds 120 minutes
 
@@ -111,7 +111,7 @@ Week 1's table was budgeted at exactly 120 required minutes, 8 of them for Step 
 
 本轮为这两页选片的理由与取舍 Why these two, and what was ruled out：
 - `activity-how-this-course-works.html`：上一轮以“检索结果多为应试与逆袭口吻”留空。本轮换了检索词（“慕课 MOOC 是什么”而非“自主学习/网课”），找到一段只讲课程形态、不谈分数与名次的科普短片。页面上的“看什么”一行已点明它与本课程的一处不同——它提到讨论区，本课程没有。
-- `lesson-2-about-ai.html`：上一轮以“选片牵涉信息披露规则”留空，这一点仍然成立——**本轮没有、也不会为这一页选任何 AI 主题的片源**。所选片子讲的是“哪些东西算个人信息”，对应的是本页“安全提示”第 ② 条（不把个人信息放进对话框），与 AI 无关，第一学期的披露控制不受影响。若 ShiFu 认为这一页不该出现与 AI 无关的视频，删掉页面上那一个 `<h2>选看 · 视频` 区块即可，其余不受影响。
+- `lesson-2-about-ai.html`：上一轮以“选片要符合课程安排”为由留空，这一点仍然成立——**本轮没有、也不会为这一页选任何 AI 主题的片源**。所选片子讲的是“哪些东西算个人信息”，对应的是本页“安全提示”第 ② 条（不把个人信息放进对话框），与 AI 无关，不影响第一学期不放 AI 主题资源的安排。若 ShiFu 认为这一页不该出现与 AI 无关的视频，删掉页面上那一个 `<h2>选看 · 视频` 区块即可，其余不受影响。
 
 **仍留 `［placeholder］` 的两页 Still placeholders**
 - `lesson-1-meet-the-instructor.html`：需教师本人出镜。这一页讲的是教师自己的学习经历，**任何第三方视频都替不了**——本轮不代选。可剪用的素材仍是 `[Chinese]-Introduction-to-Online-Learning.mov`（2021 自录），是否剪用由 ShiFu 决定。

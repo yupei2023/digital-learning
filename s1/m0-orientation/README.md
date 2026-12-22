@@ -29,12 +29,12 @@ English parallel: ① Describe how this course runs (one page a week, open Monda
 | 1 | `index.html` | 单元首页 Module overview | 情境引入（没有教室、没有讨论区，只有页面和你）→ 核心问题 → 三条目标 → 一周地图（四步 + 读本 + 反思，各标分钟）→ 预计用时 → 🚫 独立 说明 → 进度条 → 怎么开始 |
 | 2 | `w1.html` | 第 1 周页面 Week 1 page | 固定十段 + **§0 起点（3 分钟）**："我觉得在线学习是____"，§7 反思回看（已批准保留）。材料区：课程介绍文字版（教师的话，展开显示）+ 公开视频《让我效率翻倍的听网课方法》（B 站 BV1DA411N78G，10 分钟，不重录；来源与备选见 `media/scripts.md`）；四步各一页；读本第 01 章（必读）。任务 = 第 4 步准备 + 写"我为什么学这门课"（不计分） |
 | 3 | `lesson-1-meet-the-instructor.html` | 第 1 步 认识教师 | 文字改写自 `【Digital Learning 2025FALL_HD】/课程教学/2024 绪论讲稿.docx` 与 2021 VoiceThread 绪论脚本：老师是更早开始学习的学生（韩愈）；三十多个学年；2020 年春四座城市完成的作品集；分数是底线、故事是上限。**不用任何旧幻灯片或照片**（含前任机构标识、教师正脸）。删去：前任学校名、旧讲稿里的助学人员称谓（本课程一律称导师）、数码护照、Canvas。两个 wixsite 链接标 待实测（选看） |
-| 4 | `lesson-2-about-ai.html` | 第 2 步 关于本课程与 AI | 教纲 v7"AI 使用规范"学生版：三种标注表（含哪些任务）、AI 使用说明写法、三条底线、认可工具清单 `[placeholder]`、工具与公平、安全提示。**信息控制**：不含年计划 §6.4 列出的任何术语、阶段名或话术（具体清单见导师手册·信息控制节，本文件不拼写） |
+| 4 | `lesson-2-about-ai.html` | 第 2 步 关于本课程与 AI | 教纲 v7"AI 使用规范"学生版：三种标注表（含哪些任务）、AI 使用说明写法、三条底线、认可工具清单 `[placeholder]`、工具与公平、安全提示。**本页范围**：只讲使用规范；如何用好 AI 在第二学期第 8 单元展开（年计划 §6.4，见导师页第 8 节“按进度开放的材料”） |
 | 5 | `lesson-3-course-guide.html` | 第 3 步 课程说明 | 教纲 v7 学生版，带页内目录：两种学习方式 · 每周怎么上 · 你的网站 · 第一学期日程表（中英各一张）· 评估与证书 · 你的外部课程（External Course Thread §5 要求的一段 + 家长知情一句）· 礼仪 · 诚信 · 节奏 · 设备 · 无障碍 · 家庭参与。登记表、日历页、建站平台、无障碍声明、开课信均 `[placeholder]` |
 | 6 | `lesson-4-get-set-up.html` | 第 4 步 准备账号与设备 | 五件事：邮箱（不注册新平台）· 设备与浏览器 · 固定两个学习时段 · 告诉家长 · （在校）找到导师。证据 = 自评清单第 7 条 |
 | 7 | `task-1-why-am-i-here.html` | 任务说明 Task page | "我为什么学这门课"150–300 字（已批准）；三个提示（一次经历 / 一个期待 / 一个担心）；保存为本地 `M0-why.txt`，第 3 周搬到"关于我"页（已批准）；自查表（量规第 ③ 行） |
 | 8 | `activity-how-this-course-works.html` | 跟做活动 Follow-along | 浏览器内分类："这门课是不是这样"十句 → ✅ 是这样 / ❌ 不是这样，每句有解释，不计分（复用 M1 的 `.sorter` 样式与脚本结构） |
-| 9 | `reading.html` | 读本 Reader | 第 01 章全文（必读，12 分钟；采用 `Transcripts Revised 文稿修订版/01-….md`，只改语言不改观点）+ 英文导读。**删改一处**：书稿举例的国外在线学校中含一个禁用词，页面版删去该校并注明"较书稿删去了一所学校"（ShiFu 已批准） |
+| 9 | `reading.html` | 读本 Reader | 第 01 章全文（必读，12 分钟；采用 `Transcripts Revised 文稿修订版/01-….md`，只改语言不改观点）+ 英文导读。**删改一处**：为保护隐私，页面版从书稿列举的国外在线学校中删去一所，并注明"较书稿删去了一所学校"（ShiFu 已批准） |
 | 10 | `rubric.html` | 量规 Rubric | 三行 = 三条目标 × 四级；本单元不计分 → 每行标"不计分"并注明证据来源（自测题号 / 自评清单 / M0-why.txt）；导师只记完成/未完成（形式已定：四级自查 + 完成/未完成） |
 | 11 | `quiz.html` + `quiz-data.js` | 自测 Self-quiz | 8 题全为情境题（"如果……你会怎么做"，_jonassen J6），不计分、可重做；W1 页用 0–7 |
 | 12 | `want-more.html` | 想学更多 Extensions | 读本 00 发刊词 `[placeholder]`、数据安全法 待实测、B 站学生经验视频（搜索提示）、Microsoft 数字素养两模块 待实测（蓝图 §14 M0 行）、一周时间记录。不含 AI 主题 |
@@ -51,7 +51,7 @@ English parallel: ① Describe how this course runs (one page a week, open Monda
 | # | 文件 File | 材料 Material |
 |---|---|---|
 | 15 | `../mentor/s1-m0-orientation/scoring-sheet.md` | W1 登记表列（学生编号 · W1 完成 ✓ · 收到首封邮件日期（W2）· 备注）；无分数；周流程；"未见邮件"的联系话术 |
-| 16 | `../mentor/s1-m0-orientation/feedback-bank.md` | 欢迎邮件句式、第 2 周前提醒句式、常见问题回复；信息控制只写"见导师手册·信息控制节"，**不在本文件拼出任何禁用词**（_jonassen J0） |
+| 16 | `../mentor/s1-m0-orientation/feedback-bank.md` | 欢迎邮件句式、第 2 周前提醒句式、常见问题回复；材料开放进度只写"见导师页第 8 节「按进度开放的材料」"（_jonassen J0） |
 | 17 | — | `README.md`（本文件）|
 
 ### 共享组件（仓库级）Shared, repo-level（`../../assets/`）
@@ -82,7 +82,7 @@ English parallel: ① Describe how this course runs (one page a week, open Monda
 | 2021 VoiceThread 绪论脚本 | `../教学 Instuction/绪论 Introduction/Voicethread-Introduction to Online Learning.docx`（同内容也在 `段玉佩在线教学-LessonPlan.doc`）| 英文版自我介绍与作品集故事（页面英文以此为底改写）| 含前任学校名与合教教师、双文凭推销段——不复用 |
 | 2021 教案 | `段玉佩在线教学-LessonPlan.doc` | 绪论课目标（"全面了解课程的内容、教学方式及考核要求"）→ 目标 ① 的来源之一 | Canvas 登录任务不适用 |
 | 致线上学习者的一封信（2021）| `../致线上学习者的信/致线上学习者的一封信 A Letter to Online Learners.docx` | 开课前"请做好如下事项"的清单体例 → 第 4 步页面结构 | 具体事项（教材、钉钉、Canvas）全部过时 |
-| 读本第 01 章 | 书稿第 173–230 行；修订稿 `Transcripts Revised 文稿修订版/01-….md` | 全文 | 修订稿举例含一个禁用词（学校名），页面版已删；修订稿"存疑"三条中另两条与页面无关 |
+| 读本第 01 章 | 书稿第 173–230 行；修订稿 `Transcripts Revised 文稿修订版/01-….md` | 全文 | 修订稿列举的国外在线学校中，有一所因隐私考虑未收入页面版；修订稿"存疑"三条中另两条与页面无关 |
 | 教纲 v7 各节 | `2026-27_…Syllabus_Two Semesters_260829.md` | 课程说明页与关于 AI 页几乎全部文字 | 教纲列出教师邮箱；是否公开写在页面上 `[placeholder]` |
 | 2025 课程简介视频 | `../【Digital Learning 2025FALL_HD】/250901 课程简介/课程简介视频/2025FALL_HD_Digital Learning.mp4` 等三个 mp4 | 可作重录参考 | 疑含旧机构标识与真实姓名；不直接上传；重录脚本见 `media/scripts.md` |
 

@@ -26,7 +26,7 @@ Embeds use Bilibili's official external player with danmaku off and no autoplay,
 
 ## 不使用的教师旧材料 Instructor's old materials NOT reused
 - `教学 Instuction/3 What is meaningful Online Learning/3 What is meaningful online learning.pptx`——含旧机构标识；其文字已见校本教材第三模块，页面按文字改写。
-- 2021 校本教材第三模块"动机"两段——改编自教师就读大学的在线高中课程页并附其网址（含禁用词），不复用、不引出处。
+- 2021 校本教材第三模块"动机"两段——改编自教师就读大学的在线高中课程页并附其网址（含校名）；为保护隐私，未采用这两段文字，也未列出网址。
 
 ---
 

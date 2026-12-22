@@ -30,7 +30,7 @@ All lesson slots, the follow-along, the task page and the module home carry publ
 Embeds use Bilibili's official external player with danmaku off and no autoplay, plus a direct link and duration. Every BV id was checked against the Bilibili view API (browser UA + Referer) on 2026-08-30: exists, public, single part.
 
 ## 刻意不用的素材 Deliberately NOT used
-- **iPad AI 学习软件测评（ReadOS 等"AI agent"笔记工具视频）**——第一学期禁 AI 主题（披露控制），未选。
+- **iPad AI 学习软件测评（ReadOS 等"AI agent"笔记工具视频）**——第一学期不收 AI 主题资源，未选。
 - **商务会议礼仪 / 会务服务礼仪培训系列**（BV1AHs1eXECG、BV1sM4y127tx、BV12x4y1o7qu 等）——倒水、迎宾、职场着装的场景与中学生一对一答疑完全不合；未选（"未找到"记录见上）。
 - **网盘拉新推广、下载加速破解类**（BV1JJBLBuEob、BV1yp3x6kE9D 等）——引导站外收益或灰色工具，不进课程页面。
 - **NAS / Docker / syncthing 等自建同步长课**（BV1RYXnYxEo2 44:39 等）——体量与年龄段远超本周定位；"实时同步"仅以 10:35 的入门版入 want-more。
