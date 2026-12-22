@@ -1,3 +1,18 @@
+# M1 tiered redesign · 2026-12-21
+
+Current page source: `tools/build-m1-m5-tiered.py` with content in `tools/tiered/m1.py` and `tools/tiered/patches.py`. It builds the quest map, three tier pages, rubric and signposts for the old addresses, and updates navigation and wording in the kept lessons. Edit the source, then run it again; do not hand-edit the built pages.
+
+Weeks 8–9 · points 6 / +3 / +1 (Base Camp / Ridge / Summit).
+- **Base Camp:** W8 learning story; W9 view of learning (3 points each).
+- **Ridge (optional):** two reader concepts used to explain the learner's own experience.
+- **Summit (optional):** try one strategy and report the result.
+
+Each Base Camp half: nothing missing = full, one evidence group missing = two-thirds, two or more = one-third. Ridge counts from two-thirds of Base Camp; Summit from two-thirds of Ridge. Work done under the earlier tasks is never redone and no score already given goes down.
+
+Everything below describes the earlier two-task version and is kept as history.
+
+---
+
 # M1 什么是学习 What is Learning? · 样板单元 Model Module
 
 第一学期 W8–9 · 10 分 · ✅ 辅助（允许 AI 辅助，附使用说明）· 每周 ≤ 120 分钟（看/读 40 · 做 60 · 反思 20；2026-08-30 按学生测试 T1–T3 修订）

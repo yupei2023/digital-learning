@@ -1,3 +1,18 @@
+# M3 tiered redesign · 2026-12-21
+
+Current page source: `tools/build-m1-m5-tiered.py` with content in `tools/tiered/m3.py` and `tools/tiered/patches.py`. It builds the quest map, three tier pages, rubric and signposts for the old addresses, and updates navigation and wording in the kept lessons. Edit the source, then run it again; do not hand-edit the built pages.
+
+Weeks 11–12 · points 9 / +4.5 / +1.5 (Base Camp / Ridge / Summit).
+- **Base Camp:** W11 goal and schedule; W12 one-week review (4.5 points each).
+- **Ridge (optional):** strategy, switch and one matched tip.
+- **Summit (optional):** use them in one real session and report.
+
+Each Base Camp half: nothing missing = full, one evidence group missing = two-thirds, two or more = one-third. Ridge counts from two-thirds of Base Camp; Summit from two-thirds of Ridge. Work done under the earlier tasks is never redone and no score already given goes down.
+
+Everything below describes the earlier two-task version and is kept as history.
+
+---
+
 # M3 有意义的数字化学习 Meaningful Digital Learning · 草案 Draft
 
 第一学期 W11–12 · 15 分 · ✅ 辅助（允许 AI 辅助，附使用说明）· 每周 ≤ 120 分钟，**含主修外部课程 60 分钟**（年计划 §3b："单元周·有外部课"：看/读 20 · 做 30 · 反思 10 · 外部 60）

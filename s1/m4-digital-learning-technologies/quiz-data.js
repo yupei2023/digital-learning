@@ -31,8 +31,8 @@ window.DL_QUIZ=[
  },
  {
   "q": [
-   "小林在六类地图的第 3 类写：“XMind——可以画各种漂亮的导图，有很多模板。”按量规第 ① 行，这一句差在哪？",
-   "Xiao Lin's map entry for category 3 reads: “XMind — draws all kinds of beautiful maps, lots of templates.” By rubric row ①, what is wrong with it?"
+   "小林在六类地图的第 3 类写：“XMind——可以画各种漂亮的导图，有很多模板。”按六类地图的要求，这一句差在哪？",
+   "Xiao Lin's map entry for category 3 reads: “XMind — draws all kinds of beautiful maps, lots of templates.” By the six-category map’s requirement, what is wrong with it?"
   ],
   "options": [
    [
@@ -141,14 +141,14 @@ window.DL_QUIZ=[
   ],
   "a": 1,
   "why": [
-   "四栏里最有价值的是“卡在哪”，具体到哪一步。“好用”和“推荐”也要改成试用时真的发生的事——但“卡在哪”空着，量规第 ② 行就只能是发展中。",
-   "The most valuable line is “what got stuck”, down to the step. “It's good” and “recommended” also need real events behind them — but a blank “what got stuck” caps rubric row ② at Developing."
+   "四栏里最有价值的是“卡在哪”，具体到哪一步。“好用”和“推荐”也要改成试用时真的发生的事——但“卡在哪”空着，这一则微评就算缺一组证据。",
+   "The most valuable line is “what got stuck”, down to the step. “It's good” and “recommended” also need real events behind them — but a blank “what got stuck” leaves that review short of evidence."
   ]
  },
  {
   "q": [
-   "小雨的作品：一张导图，中心是“主修课第 2 单元”，下面 12 个分支，每个分支一两个词，导出后发在网站上。按任务 2 的规格，她最该改的是什么？",
-   "Xiao Yu's artifact: a mind map whose centre is “core course, unit 2”, with 12 branches of one or two words each, exported and posted on her site. By the Task 2 spec, what should she change first?"
+   "小雨的作品：一张导图，中心是“主修课第 2 单元”，下面 12 个分支，每个分支一两个词，导出后发在网站上。按小作品的规格，她最该改的是什么？",
+   "Xiao Yu's artifact: a mind map whose centre is “core course, unit 2”, with 12 branches of one or two words each, exported and posted on her site. By the artifact spec, what should she change first?"
   ],
   "options": [
    [
@@ -199,8 +199,8 @@ window.DL_QUIZ=[
   ],
   "a": 3,
   "why": [
-   "再装一个，得到的只是又一次“装上的满足感”。把已有的一件真的用 5 分钟，才把“藏”变成“用”——这正是任务 1“5 分钟真事”的用意。删几个、留哪件，是单元收尾对着两个数字再决定的事。",
-   "Installing another buys only one more hit of installation-satisfaction. Five real minutes with the app he already opens turns owning into using — exactly what Task 1's “5 real minutes” is for. What to delete and what to keep is decided at the module wrap-up, facing the two numbers."
+   "再装一个，得到的只是又一次“装上的满足感”。把已有的一件真的用 5 分钟，才把“藏”变成“用”——这正是“真的用 5 分钟”的用意。删几个、留哪件，是单元收尾对着两个数字再决定的事。",
+   "Installing another buys only one more hit of installation-satisfaction. Five real minutes with the app he already opens turns owning into using — exactly what “5 real minutes” is for. What to delete and what to keep is decided at the module wrap-up, facing the two numbers."
   ]
  },
  {

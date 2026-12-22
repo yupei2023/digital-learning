@@ -1,3 +1,18 @@
+# M5 tiered redesign · 2026-12-21
+
+Current page source: `tools/build-m1-m5-tiered.py` with content in `tools/tiered/m5.py` and `tools/tiered/patches.py`. It builds the quest map, three tier pages, rubric and signposts for the old addresses, and updates navigation and wording in the kept lessons. Edit the source, then run it again; do not hand-edit the built pages.
+
+Weeks 15–16 · points 12 / +6 / +2 (Base Camp / Ridge / Summit).
+- **Base Camp:** W15 Portfolio v1; W16 independent reflection (6 points each).
+- **Ridge (optional):** two then–now comparisons and one left-out reason.
+- **Summit (optional):** reader test and one change.
+
+Each Base Camp half: nothing missing = full, one evidence group missing = two-thirds, two or more = one-third. Ridge counts from two-thirds of Base Camp; Summit from two-thirds of Ridge. Work done under the earlier tasks is never redone and no score already given goes down.
+
+Everything below describes the earlier two-task version and is kept as history.
+
+---
+
 # M5 学期作品集与反思 Semester Portfolio & Reflection
 
 第一学期 W15–16 · 20 分 · **总结性** · 任务 1 ✅ 辅助（作品集与成长说明，AI 可辅助文字并附说明）+ 任务 2 🚫 独立（学期反思，全程不用 AI，含润色与翻译）· 每周 ≤ 120 分钟（年计划 v2.1 §3b"作品集周"：整理与写作 100 · 反思 20；**外部课程自本周暂停，寒假选做、不计分**）

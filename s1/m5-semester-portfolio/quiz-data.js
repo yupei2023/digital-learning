@@ -60,8 +60,8 @@ window.DL_QUIZ=[
  },
  {
   "q": [
-   "小明挑好了 5 件——全是 M4 两周里做的。按任务 1 的硬性要求，问题在哪？",
-   "Xiao Ming's five picks are ready — all from M4's two weeks. By Task 1's requirements, what's the problem?"
+   "小明挑好了 5 件——全是 M4 两周里做的。按作品集的要求，问题在哪？",
+   "Xiao Ming's five picks are ready — all from M4's two weeks. By the portfolio’s requirements, what's the problem?"
   ],
   "options": [
    [
@@ -160,8 +160,8 @@ window.DL_QUIZ=[
     "Polishing yes, drafting no"
    ],
    [
-    "不可以——任务 2 是 🚫 独立任务，润色和翻译都算用 AI；语言不完美不扣分",
-    "No — Task 2 is 🚫 Independent; polishing and translation both count as AI use, and imperfect language costs nothing"
+    "不可以——学期反思是 🚫 独立任务，润色和翻译都算用 AI；语言不完美不扣分",
+    "No — the reflection is 🚫 Independent; polishing and translation both count as AI use, and imperfect language costs nothing"
    ],
    [
     "写英文版的时候可以",
@@ -170,8 +170,8 @@ window.DL_QUIZ=[
   ],
   "a": 2,
   "why": [
-   "反思是一面镜子，评的就是你自己的话。作品集（任务 1）才是 ✅ 辅助；两项任务的标注不同，别搬混。",
-   "The reflection is a mirror, scored precisely on your own voice. The portfolio (Task 1) is the ✅ Assisted one — the two tasks carry different designations."
+   "反思是一面镜子，评的就是你自己的话。作品集才是 ✅ 辅助；两项任务的标注不同，别搬混。",
+   "The reflection is a mirror, scored precisely on your own voice. The portfolio is the ✅ Assisted one — the two tasks carry different designations."
   ]
  },
  {

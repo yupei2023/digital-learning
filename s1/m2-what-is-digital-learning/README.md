@@ -1,3 +1,18 @@
+# M2 tiered redesign · 2026-12-21
+
+Current page source: `tools/build-m1-m5-tiered.py` with content in `tools/tiered/m2.py` and `tools/tiered/patches.py`. It builds the quest map, three tier pages, rubric and signposts for the old addresses, and updates navigation and wording in the kept lessons. Edit the source, then run it again; do not hand-edit the built pages.
+
+Week 10 · points 6 / +3 / +1 (Base Camp / Ridge / Summit).
+- **Base Camp:** three starting lines and own definition; other side first, then own position with a sourced reason (3 points each).
+- **Ridge (optional):** second benefit, second risk with its measure, one reader concept.
+- **Summit (optional):** let the letter take one rebuttal, then revise one sentence.
+
+Each Base Camp half: nothing missing = full, one evidence group missing = two-thirds, two or more = one-third. Ridge counts from two-thirds of Base Camp; Summit from two-thirds of Ridge. Work done under the earlier tasks is never redone and no score already given goes down.
+
+Everything below describes the earlier two-task version and is kept as history.
+
+---
+
 # M2 什么是数字化学习 What is Digital Learning?
 
 第一学期 W10 · 10 分 · ✅ 辅助（允许 AI 辅助，附使用说明）· 每周 ≤ 120 分钟（看/读 40 · 做 60 · 反思 20）
