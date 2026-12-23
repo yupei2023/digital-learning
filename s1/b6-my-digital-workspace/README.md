@@ -7,3 +7,5 @@ Base Camp 80 min / 3 pts: four-corner workspace record, six-line B1–B6 invento
 All downstream essentials remain at Base Camp. A screen tour moves to the optional Ridge. New recovery practice is restricted to disposable files. No installs, purchases, new dates or new accounts required. Browser badges are checklist completion, never grades. Scoring prerequisites match B5: Base >=2 before Ridge; Ridge >=1 before Summit.
 
 The guided rehearsal is optional reference, not an extra required task. Existing lesson clips, source handout and quiz are retained. Mentor review: score evidence, not tool brand or self-rated confidence; privacy slips prompt correction without deduction.
+
+Document route (decided 2026-12-23): a student without a website hands in one emailed document for both Base Camp parts, after step 8. For the Ridge tour, the recording goes in the same email; only if it is too big to send, four captioned screenshots go in the document. Same requirements, same score. The student wording is in the shared FAQ (`#document`) and below the rubric table.

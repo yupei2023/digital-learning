@@ -10,11 +10,11 @@ Semester 1, W1 · ungraded · 🚫 Independent (no AI use in this module) · ≤
 核心问题 Essential questions（教纲 v7）：这是一门什么样的课？我为什么学它？
 
 单元目标（= 量规评分行）Module objectives (= rubric rows) — **2026-08-30 ShiFu 批准 approved as written**：
-① 说出这门课怎么运行——每周一页、周一开放周日发布、每周不超过 2 小时、没有迟交处罚但有建议节奏——以及遇到困难时从哪里获得帮助；
+① 说出这门课怎么运行——每周一个起始页、周一开放周日发布、每周不超过 2 小时、没有迟交处罚但有建议节奏——以及遇到困难时从哪里获得帮助；
 ② 说出三种 AI 标注（🚫 独立 / ✅ 辅助 / 🔬 实验）的含义与使用 AI 的三条底线，并知道去哪里查看课程认可的工具清单；
 ③ 走完入门四步（认识教师 → 关于本课程与 AI → 读课程说明 → 准备账号与设备），并写下"我为什么学这门课"。
 
-English parallel: ① Describe how this course runs (one page a week, open Monday / publish by Sunday, ≤ 2 h a week, no late penalty but a suggested pace) and where to get help; ② Explain the three AI designations and the three hard rules, and know where the approved-tool list lives; ③ Complete the four-step map and write "Why am I taking this course?".
+English parallel: ① Describe how this course runs (one start page a week, open Monday / publish by Sunday, ≤ 2 h a week, no late penalty but a suggested pace) and where to get help; ② Explain the three AI designations and the three hard rules, and know where the approved-tool list lives; ③ Complete the four-step map and write "Why am I taking this course?".
 
 目标来源与改动说明 Where these come from：蓝图 v6 §7 M0 两条目标（① 运行方式与求助途径；② 四步 + 问答区首帖）。年计划 v2 取消讨论区，"首帖"改为个人反思"我为什么学这门课"（年计划 W1 行、教纲 W1 行）；新增 ②（AI 标注与底线），因为《关于本课程与 AI》页是四步之一、且是全学期 AI 规范的唯一学生入口。Blueprint's two M0 objectives, with the forum post replaced by the personal reflection per Year Plan v2, plus a new objective ② because the About-AI page is the semester's only student-facing entry to the AI rules.
 
