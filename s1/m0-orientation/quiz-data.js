@@ -25,8 +25,8 @@ window.DL_QUIZ=[
   ],
   "a": 1,
   "why": [
-   "每个页面按固定顺序设计：目标 → 用时 → 材料 → 跟做 → 任务……跳过前面的部分，任务会做不好。",
-   "Every page follows a fixed order: objectives → time → materials → follow-along → task. Skip the front and the task suffers."
+   "每一关的步骤都按顺序排好，前面的练习是为后面的任务准备的。跳过前面，任务会做不好。",
+   "The steps in each tier are in order, and the early ones prepare you for the task. Skip them and the task suffers."
   ]
  },
  {
@@ -40,8 +40,8 @@ window.DL_QUIZ=[
     "Finish Week 5 first, then start Week 6"
    ],
    [
-    "先做第 6 周，缓冲周再补第 5 周",
-    "Do Week 6 first and catch up on Week 5 in a buffer week"
+    "先做第 6 周，有空再补第 5 周",
+    "Do Week 6 first and catch up on Week 5 when there is time"
    ],
    [
     "放弃第 5 周，反正会扣分",
@@ -54,8 +54,8 @@ window.DL_QUIZ=[
   ],
   "a": 1,
   "why": [
-   "没有迟交处罚，也不需要申请延期；规则是“先做本周，再补以前”，国庆周就是给你补做的。",
-   "No late penalty and no extensions needed; the rule is “current week first, then catch up” — National Day week exists for that."
+   "没有迟交处罚，也不需要申请延期；规则是“先做本周，再补以前”。遇到缓冲周，正好用来补做。",
+   "No late penalty and no extensions needed; the rule is “current week first, then catch up”. A buffer week, when there is one, is a good time for it."
   ]
  },
  {
@@ -176,8 +176,8 @@ window.DL_QUIZ=[
  },
  {
   "q": [
-   "第 10 周的立场短文写完了。在校学生把它“交”到哪里？",
-   "The Week 10 position piece is done. Where does an enrolled student “hand it in”?"
+   "第 10 周的立场短文写完了。用个人网站交作业的在校学生，把它“交”到哪里？",
+   "The Week 10 position piece is done. Where does an enrolled student who uses a personal website “hand it in”?"
   ],
   "options": [
    [
@@ -199,8 +199,8 @@ window.DL_QUIZ=[
   ],
   "a": 1,
   "why": [
-   "所有“提交”都是：发布在自己的网站 + 登记链接（在校学生）。公开学习者只发布。",
-   "Every “submission” = publish on your own site + register the link (enrolled). Open learners just publish."
+   "第 3 周起，“提交”一般就是：发布在自己的网站 + 登记链接（在校学生）；公开学习者发布后，把链接发给自己。例外有两种：第 2 周的 B1 用邮件交；实在做不了网站的，可以交三页的文档。",
+   "From Week 3, “submitting” normally means: publish on your own site + register the link (enrolled); open learners publish and email themselves the link. Two exceptions: B1 in Week 2 is sent by email, and a student who truly cannot build a site may hand in a three-page document."
   ]
  },
  {
